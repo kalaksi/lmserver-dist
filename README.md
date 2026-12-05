@@ -1,8 +1,12 @@
 # Light Metrics Server
 
-Proprietary metrics database binary used by [Lightkeeper](https://github.com/kalaksi/lightkeeper).
+Light Metrics Server is an optional, closed-source database server for [Lightkeeper](https://github.com/kalaksi/lightkeeper).
+It stores historical metrics and alert data locally and does not require network access.
 
-Lightkeeper downloads a signed release of this binary automatically when charts are enabled.
+The metrics server helps support Lightkeeper’s open-core model. You can use charts and alert history without a subscription,
+but with some limits. A paid plan offers additional features and helps fund development while keeping Lightkeeper open source.
+
+Lightkeeper automatically downloads a signed release of the server when you enable charts.
 
 ## License
 
